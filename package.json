@@ -62,10 +62,10 @@
     "uglifyjs-webpack-plugin": "^1.1.6",
     "webpack": "^3.10.0",
     "webpack-dev-server": "^2.9.6",
-    "prismjs": "^1.9.0",
+    "prismjs": "^1.21.0",
     "react-prism": "^4.3.2"
   },
   "dependencies": {
-    "highcharts": "^6.0.4"
+    "highcharts": "^11.4.9"
   }
 }
